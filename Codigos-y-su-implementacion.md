@@ -203,24 +203,36 @@ sqlite3.
 
 **consola cmd** 
 
-pip install pipenv
+`pip install pipenv
+
 cd ../flask-sqlite3-frontend-iot
-pipenv shell
+
+pipenv shell`
 
 ejecutara el script de phyton en su entorno de trabajo 1 vez y este creara las reglas y dependencias para su ejecion cuando el equipo se reinicie.
 
-en caso de que la base de datos no se encuentre sera necesario crearla otra vez, con los siquientes comandos en consola
-    cd ../flask-sqlite3-frontend-iot
+en caso de que la base de datos no se encuentre sera necesario crearla otra vez, con los siquientes comandos en consola.
+
+   ` cd ../flask-sqlite3-frontend-iot
+
     sqlite3 database/Temp.db
+
     > .databases
+
     > .exit
+
      python
+
      >>>from app import db //importar el modelo de la db
+
      >>> db.create_all()  //crear la tabla en el archivo
-     >>> exit()
+
+    >>> exit()`
 
 **SCRIPT DE PYTHON Frontend** 
-`from flask import Flask, render_template, request, url_for, redirect
+
+`
+from flask import Flask, render_template, request, url_for, redirect
 from flask_sqlalchemy import SQLAlchemy
 import datetime
 
@@ -272,27 +284,35 @@ def turnoff():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
 `
 
 **dependencias ccs**
 para el html
-`body {
+
+
+`
+ body {
     background: #5D4157;  /* fallback for old browsers */
     background: -webkit-linear-gradient(to right, #A8CABA, #5D4157);  /* Chrome 10-25, Safari 5.1-6 */
-    background: linear-gradient(to right, #A8CABA, #5D4157); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    background: linear-gradient(to right, #A8CABA, #5D4157); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, 
+ Safari 7+ */
     
-}
+ }
 
-.title {
+ .title {
     font-family: 'Anton', sans-serif;
-}
+ }
 
-.done {
+ .done {
     text-decoration: line-through;
     color: #cfcfcf;
-}` 
+ }
+`
+ 
 
 **pagina html con javascript**
+
 `<!DOCTYPE html>
 <html lang="en">
 
