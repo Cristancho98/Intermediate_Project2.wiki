@@ -15,13 +15,13 @@
 7. Compilar el script usando python NOMBREDELSCRIPT.py
 
 **DIAGRAMA DE CONEXIÓN I2C** //LISTO
+![esque](https://github.com/Cristancho98/Intermediate_Project2/blob/master/Esquem%C3%A1ticos/I2C_esquematico.PNG?raw=true)
 
-<a href="I2C"><img src="../master/Esquemáticos/I2C_esquematico.PNG"  width="70%" align="center"></a>
 
 ## PROCEDIMIENTO DE LA SOLUCIÓN
 **DIAGRAMA DE CONEXIÓN** 
+![](https://github.com/Cristancho98/Intermediate_Project2/blob/master/Diagramas/Conexi%C3%B3n.PNG?raw=true)
 
-%% <a href="I2C"><img src="../master/Diagramas/Conexión.PNG"  width="70%" align="center"></a>
 
 **CONFIGURACIÓN DE RASPBERRY COMO ACCESS POINT**
 * sudo apt install dnsmasq hostapd
