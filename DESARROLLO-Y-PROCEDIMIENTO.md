@@ -8,8 +8,7 @@
 5. Realizar el Script en raspbian por comunicación SSH 
 
 ### DIAGRAMA DE CONEXIÓN DEL SENSOR
-<a href="I2C"><img src="../master/Imagenes/Esquemático.png"  width="50%" align="justify"></a>
+![diagrama de conexion sensor](https://github.com/Cristancho98/Intermediate_Project2/blob/master/Imagenes/Esquem%C3%A1tico.png?raw=true)
 
 ### DIAGRAMA DE BLOQUES DE LA SOLUCIÓN
-
-<a href="I2C"><img src="../master/Diagramas/BLOQUES.PNG"  width="80%" align="justify"></a>
+![bloques](https://github.com/Cristancho98/Intermediate_Project2/blob/master/Diagramas/BLOQUES.PNG?raw=true)
